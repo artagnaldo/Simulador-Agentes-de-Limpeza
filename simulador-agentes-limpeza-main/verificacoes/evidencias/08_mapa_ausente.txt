@@ -1,0 +1,4 @@
+Gerado em 2026-12-08T10:37:01
+
+Pasta de mapas vazia simulada.
+mensagem exibida na interface: Nenhum mapa encontrado em 'C:\Users\l\AppData\Local\Temp\tmpdm85y6zx'. Rode: python scripts/baixar_mapas.py (ou, so para teste offline: python scripts/gerar_mapas_teste.py).
